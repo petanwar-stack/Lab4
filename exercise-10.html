@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Exercise 10</title></head>
+<body>
+    <input type="number" id="numberInput" placeholder="Enter a number" />
+    <button onclick="calculateSquare()">Square It</button>
+    <p id="output"></p>
+
+<script src="js/closureSquare.js"></script>
+<script>
+function calculateSquare() {
+    let num = document.getElementById("numberInput").value;
+    let squareIt = closureSquare();
+    document.getElementById("output").textContent =
+        "The square of " + num + " is " + squareIt(num);
+}
+</script>
+</body>
+</html>
